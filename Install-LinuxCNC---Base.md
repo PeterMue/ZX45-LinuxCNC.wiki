@@ -1,4 +1,4 @@
-# Install LinuxCNC Base System
+# Debian Installation
 
 The installation of the base LinuxCNC System is pretty forward.
 Just download the pre-packaged Debian ISO from [linuxcnc.org](http://linuxcnc.org/docs/2.7/html/getting-started/getting-linuxcnc.html), write the iso to an installation medium and boot from it.
@@ -61,3 +61,15 @@ _The following screenshots are taken from the installation on a virtual machine.
 ... and we're done!
 
 ![Installation Step 24](https://github.com/PeterMue/ZX45-LinuxCNC-assets/raw/master/images/debian-install/step-24.png)
+
+# Update
+
+Right after the installation you should check if there are any updates available and install them.
+Open a terminal and run:
+
+`sudo apt-get update && sudo apt-get upgrade -y`
+
+
+***
+
+* 
